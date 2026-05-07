@@ -1,0 +1,9 @@
+# For environments that prefer requirements.txt over pyproject extras.
+# Mirrors the [project.optional-dependencies].dev table in pyproject.toml.
+-e .
+pytest>=8.0
+pytest-cov>=4.1
+moto[ec2,sns,iam,cloudwatch]>=5.0
+ruff>=0.4
+bandit>=1.7
+pre-commit>=3.6
